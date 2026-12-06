@@ -1,0 +1,54 @@
+{
+    "customer": [
+        {
+            "id": "DUO-01",
+            "text": "We can help troubleshoot lessons getting stuck after completion.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1u2asq2/duolingo_gets_stuck_after_i_finish_a_lesson_am_i/"
+        },
+        {
+            "id": "DUO-02",
+            "text": "We can investigate crashes occurring after lessons or during ads.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1v1zx6j/bugged_lesson/"
+        },
+        {
+            "id": "DUO-03",
+            "text": "We can help restore answer confirmation when lessons become unresponsive.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1wg0z5z/unresponsive_ui_midlesson/"
+        },
+        {
+            "id": "DUO-04",
+            "text": "We can help reduce disruptive ads and subscription interruptions.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1qmkxd9/ad_sucks/"
+        },
+        {
+            "id": "DUO-05",
+            "text": "We can review excessive unskippable subscription advertisements.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1xc2wgw/noticed_more_ads_today/"
+        },
+        {
+            "id": "DUO-06",
+            "text": "We can clarify energy deductions and review incorrect charges.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1ldb7m7/energy_has_ruined_the_experience/"
+        },
+        {
+            "id": "DUO-07",
+            "text": "We can help investigate unexpected annual subscription charges.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1vwxzwy/got_offered_a_free_trial_for_second_time_but_got/"
+        },
+        {
+            "id": "DUO-08",
+            "text": "We can check trial reminders and help prevent surprise renewals.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1um4h0i/duolingo_promised_a_reminder_before_my_trial/"
+        },
+        {
+            "id": "DUO-09",
+            "text": "We can support your Spanish learning journey and celebrate progress.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1rr7ozq/best_habbit_i_learned_recently/"
+        },
+        {
+            "id": "DUO-10",
+            "text": "We can explain grammar features and help you find explanations.",
+            "source_url": "https://www.reddit.com/r/duolingo/comments/1uwlgzw/duolingo_does_teach_grammar/"
+        }
+    ]
+}
